@@ -1,0 +1,16 @@
+INFO:root:Job started
+INFO:root:Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+ERROR:root:'utf-8' codec can't decode byte 0xff in position 0: invalid start byte
+INFO:root:Job started
+INFO:root:Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+ERROR:root:Missing 'close' column
+INFO:root:Job started
+INFO:root:Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+ERROR:root:Missing 'close' column; found columns: ['\ufffd\ufffdc']
+INFO:root:Job started
+INFO:root:Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+ERROR:root:Missing 'close' column; found columns: ['\ufffd\ufffdc']
+INFO:root:Job started
+INFO:root:Config loaded: {'seed': 42, 'window': 5, 'version': 'v1'}
+INFO:root:Rows loaded: 6
+INFO:root:Metrics: {'version': 'v1', 'rows_processed': 6, 'metric': 'signal_rate', 'value': np.float64(0.3333), 'latency_ms': 37, 'seed': 42, 'status': 'success'}
